@@ -1,1 +1,1 @@
-[Intro to SQL for Data Science](Intro-to-SQL-for-Data-Science.md)
+[Intro to SQL for Data Science](Intro-to-SQL-for-Data-Science)
