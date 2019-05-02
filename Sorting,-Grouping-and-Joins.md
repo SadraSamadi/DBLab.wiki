@@ -1,4 +1,4 @@
-# ORDER BY
+## ORDER BY
 
 Get the names of people from the `people` table, sorted alphabetically:
 ```sql
@@ -20,7 +20,7 @@ select birthdate, name
 from people
 order by birthdate;
 ```
-# Sorting single columns
+## Sorting single columns
 
 Get the title of films released in 2000 or 2012, in the order they were released:
 ```sql
@@ -45,7 +45,7 @@ from films
 where title like 'M%'
 order by title;
 ```
-# Sorting single columns (DESC)
+## Sorting single columns (DESC)
 
 Get the IMDB score and film ID for every film from the reviews table, sorted from highest to lowest score:
 ```sql
@@ -60,7 +60,7 @@ select title, duration
 from films
 order by duration desc;
 ```
-# Sorting multiple columns
+## Sorting multiple columns
 
 Get the birth date and name of people in the `people` table, in order of when they were born and alphabetically by name:
 ```sql
@@ -75,7 +75,7 @@ select certification, release_year, title
 from films
 order by certification, release_year;
 ```
-# GROUP BY
+## GROUP BY
 
 Get the release year and count of films released in each year:
 ```sql
@@ -112,7 +112,7 @@ from films
 group by release_year, country
 order by release_year, country;
 ```
-# HAVING
+## HAVING
 
 In how many different years were more than 200 movies released? (Having):
 ```sql

@@ -1,4 +1,4 @@
-# Filtering results
+## Filtering results
 
 Get all details for all films released in 2016:
 ```sql
@@ -6,7 +6,7 @@ select *
 from films
 where release_year = 1996;
 ```
-# Simple filtering of numeric values
+## Simple filtering of numeric values
 
 Get the number of films released before 2000:
 ```sql
@@ -21,7 +21,7 @@ select title, release_year
 from films
 where release_year > 2000;
 ```
-# Simple filtering of text
+## Simple filtering of text
 
 Get all details for all French language films:
 ```sql
@@ -50,7 +50,7 @@ select *
 from films
 where certification = 'R';
 ```
-# WHERE AND
+## WHERE AND
 
 Get the title and release year for all Spanish language films released before 2000:
 ```sql
@@ -72,8 +72,9 @@ select title, release_year
 from films
 where release_year >= 1990 and release_year < 2000;
 ```
-# WHERE OR
-# WHERE AND OR
+## WHERE OR
+
+## WHERE AND OR
 
 Get the title and release year of all films released in 1990 or 2000 that were longer than two hours. Remember, duration is in minutes:
 ```sql
@@ -81,7 +82,7 @@ select title, release_year
 from films
 where (release_year = 1990 or release_year = 2000) and duration > 120;
 ```
-# BETWEEN
+## BETWEEN
 
 Get the title and release year of all films released between 1990 and 2000 (inclusive):
 ```sql
@@ -89,8 +90,9 @@ select title, release_year
 from films
 where release_year between 1990 and 2000;
 ```
-# WHERE IN
-# NULL and IS NULL
+## WHERE IN
+
+## NULL and IS NULL
 
 Get the names of people who are still alive, i.e. whose death date is missing:
 ```sql
@@ -105,7 +107,7 @@ select count(*)
 from films
 where language is null;
 ```
-# Like and NOT LIKE
+## Like and NOT LIKE
 
 Get the names of all people whose names begin with 'B'. The pattern you need is `'B%'`:
 ```sql

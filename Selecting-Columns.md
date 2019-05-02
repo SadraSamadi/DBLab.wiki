@@ -1,4 +1,4 @@
-# Selecting Single Columns
+## Selecting Single Columns
 
 Select the `title` column from the `films` table:
 ```sql
@@ -24,7 +24,7 @@ select title
 from films;
 ```
 
-# Selecting Multiple Columns
+## Selecting Multiple Columns
 
 Get the title and release year for every film:
 ```sql
@@ -43,7 +43,7 @@ Get all columns from the `films` table:
 select * from
 films;
 ```
-# Select DISTINCT
+## Select DISTINCT
 
 Get all the unique countries represented in the `films` table:
 ```sql
@@ -62,7 +62,7 @@ Get the different types of film roles from the `roles` table:
 select distinct role
 from roles;
 ```
-# Learning to COUNT
+## Learning to COUNT
 
 Count the number of rows in the `people` table:
 ```sql

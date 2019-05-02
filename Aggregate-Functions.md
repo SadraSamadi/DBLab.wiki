@@ -1,4 +1,4 @@
-# Aggregate function
+## Aggregate function
 
 Use the `SUM` function to get the total duration of all films:
 ```sql
@@ -23,7 +23,7 @@ Get the average amount grossed by all films:
 select avg(gross)
 from films;
 ```
-# Combining aggregate functions with WHERE
+## Combining aggregate functions with WHERE
 
 Use the `SUM` function to get the total amount grossed by all films made in the year 2000 or later:
 ```sql
@@ -52,13 +52,13 @@ select max(gross)
 from films
 where release_year between 2000 and 2012;
 ```
-# A note on arithmetic
+## A note on arithmetic
 
 What is the result of `SELECT (10 / 3);`?
 ```
 3
 ```
-# It's AS simple AS aliasing
+## It's AS simple AS aliasing
 
 Get the title and net profit (the amount a film grossed, minus its budget) for all films. Alias the net profit as `net_profit`:
 ```sql
@@ -71,7 +71,7 @@ Get the title and duration in hours for all films. The duration is in minutes, s
 select title, (duration / 60.0) as duration_hours
 from films;
 ```
-# Even more aliasing
+## Even more aliasing
 
 Get the average duration in hours for all films, aliased as `avg_duration_hours`:
 ```sql
